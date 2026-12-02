@@ -1,6 +1,6 @@
 # Stardew Valley Mod Türkçe Çevirileri & Özel Modlar
 
-Stardew Valley 1.6 mod paketi için tüm `tr.json` ve özel Türkçe çeviri dosyalarının tam yedeği (**137 dosya**, **92 mod/modül**), kendi geliştirdiğimiz **6 özel SMAPI modu** ve yamalanan mevcut mod düzeltmeleri.
+Stardew Valley 1.6 mod paketi için tüm `tr.json` ve özel Türkçe çeviri dosyalarının tam yedeği (**137 dosya**, **92 mod/modül**), kendi geliştirdiğimiz **7 özel SMAPI modu** ve yamalanan mevcut mod düzeltmeleri.
 
 ## Kurulum (Modlar Güncellendiğinde Geri Yükleme)
 1. **Türkçe Çeviriler + Yamalar:** PowerShell ile `.\kur.ps1` çalıştırın (veya `Mods` klasörünü oyunun `Stardew Valley\Mods` klasörüne kopyalayıp **"Hedefteki dosyaları değiştir"** deyin).
@@ -18,8 +18,9 @@ Tüm özel modların derlenmiş ve kuruluma hazır `.zip` paketleri `OzelModlar/
 | Happy Birthday Cache Lag Fix | `1.0.0` | `Local.HappyBirthdayLagFix` | `OzelModlar/HappyBirthdayLagFix.zip` | `Happy Birthday` modunun Content Patcher hediye token'larını günde 1 kez önbellekleyerek her 10 oyun dakikasında bir tüm mod asset önbelleğinin sıfırlanmasını ve FPS droplarını önler. |
 | Mute On Focus Loss | `1.0.0` | `Antigravity.MuteOnFocusLoss` | `OzelModlar/MuteOnFocusLoss.zip` | Alt-Tab yapıldığında (pencere odak kaybettiğinde) tüm oyun seslerini ve müziği otomatik susturur, geri dönünce eski seviyesine getirir. |
 | Luck Tooltip Enhancer | `1.0.0` | `Local.LuckTooltipEnhancer` | `OzelModlar/LuckTooltipEnhancer.zip` | **UI Info Suite 2 Alternative** (`DazUki.UIInfoSuite2Alt` gerekli) şans ikonuna 0–100% şans yüzdesi, kesin değer ve min/max aralığı ekler. |
+| Wear More Rings UI Text Fit Fix | `1.0.0` | `Local.WearMoreRingsUIFix` | `OzelModlar/WearMoreRingsUIFix.zip` | Genişletilmiş yüzük slotlarıyla (`bcmpinc.WearMoreRings`, örn. 12 yüzük) envanter ekranındaki sağ bilgi satırlarının (çiftlik adı, para, gelir, Türkçe uzun tarih) yüzüklerin ve sağ üst ikonların üstüne binmesini / sağdan kesilmesini önler. |
 
-- Toplu kurulum paketi: `OzelModlar/OzelModlar-Tumu.zip` (6 özel modun tamamı).
+- Toplu kurulum paketi: `OzelModlar/OzelModlar-Tumu.zip` (7 özel modun tamamı).
 
 ## Değiştirilen / Yamalanan Mevcut Modlar (`DegistirilenModlar/`)
 

@@ -1,0 +1,16 @@
+{
+  "Name": "Wear More Rings UI Text Fit Fix",
+  "Author": "Local",
+  "Version": "1.0.0",
+  "Description": "Dynamically centers and scales the right-hand InventoryPage info lines (farm name, funds, earnings, date) so they never overlap expanded ring slots or UI icons.",
+  "UniqueID": "Local.WearMoreRingsUIFix",
+  "EntryDll": "WearMoreRingsUIFix.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "bcmpinc.WearMoreRings",
+      "IsRequired": false
+    }
+  ]
+}
