@@ -1,0 +1,44 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Mods/VadiPC/Furniture",
+      "FromFile": "assets/furniture.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Furniture",
+      "Entries": {
+        "VadiPC_Desktop": "VadiPC_Desktop/decor/2 2/2 1/1/5000/2/{{i18n:desktop.name}}/0/Mods\\VadiPC\\Furniture",
+        "VadiPC_Laptop": "VadiPC_Laptop/decor/1 1/1 1/1/3500/2/{{i18n:laptop.name}}/2/Mods\\VadiPC\\Furniture"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "Carpenter", "Items" ],
+      "Entries": {
+        "Local.VadiPC_Desktop": {
+          "Id": "Local.VadiPC_Desktop",
+          "ItemId": "(F)VadiPC_Desktop",
+          "Price": 5000,
+          "IgnoreShopPriceModifiers": true
+        },
+        "Local.VadiPC_Laptop": {
+          "Id": "Local.VadiPC_Laptop",
+          "ItemId": "(F)VadiPC_Laptop",
+          "Price": 3500,
+          "IgnoreShopPriceModifiers": true
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Mail",
+      "Entries": {
+        "Local.VadiPC_MaruIntro": "{{i18n:maru.letter.body}}[#]{{i18n:maru.letter.title}}"
+      }
+    }
+  ]
+}

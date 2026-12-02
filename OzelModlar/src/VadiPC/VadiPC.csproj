@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>VadiPC</AssemblyName>
+    <RootNamespace>VadiPC</RootNamespace>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GamePath>C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley</GamePath>
+    <DevModDir>$(GamePath)\Mods_Dev\VadiPC</DevModDir>
+    <DevCpDir>$(GamePath)\Mods_Dev\[CP] VadiPC</DevCpDir>
+    <ContentPackSrc>$(MSBuildProjectDirectory)\..\[CP] VadiPC</ContentPackSrc>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="StardewModdingAPI">
+      <HintPath>$(GamePath)\StardewModdingAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SMAPI.Toolkit.CoreInterfaces">
+      <HintPath>$(GamePath)\smapi-internal\SMAPI.Toolkit.CoreInterfaces.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Stardew Valley">
+      <HintPath>$(GamePath)\Stardew Valley.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="StardewValley.GameData">
+      <HintPath>$(GamePath)\StardewValley.GameData.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoGame.Framework">
+      <HintPath>$(GamePath)\MonoGame.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="xTile">
+      <HintPath>$(GamePath)\xTile.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="DeployToModsDev" AfterTargets="Build" Condition="'$(SkipDevDeploy)' != 'true'">
+    <MakeDir Directories="$(DevModDir)" />
+    <MakeDir Directories="$(DevModDir)\assets" />
+    <MakeDir Directories="$(DevModDir)\assets\wallpapers" />
+    <MakeDir Directories="$(DevModDir)\i18n" />
+    <MakeDir Directories="$(DevCpDir)" />
+
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DevModDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(TargetDir)$(AssemblyName).pdb" DestinationFolder="$(DevModDir)" Condition="Exists('$(TargetDir)$(AssemblyName).pdb')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\manifest.json" DestinationFolder="$(DevModDir)" SkipUnchangedFiles="true" />
+
+    <ItemGroup>
+      <ModAssetFiles Include="$(MSBuildProjectDirectory)\assets\**\*.*" />
+      <ModI18nFiles Include="$(MSBuildProjectDirectory)\i18n\**\*.*" />
+      <CpFiles Include="$(ContentPackSrc)\**\*.*" />
+    </ItemGroup>
+
+    <Copy SourceFiles="@(ModAssetFiles)" DestinationFiles="@(ModAssetFiles->'$(DevModDir)\assets\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ModI18nFiles)" DestinationFiles="@(ModI18nFiles->'$(DevModDir)\i18n\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(CpFiles)" DestinationFiles="@(CpFiles->'$(DevCpDir)\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

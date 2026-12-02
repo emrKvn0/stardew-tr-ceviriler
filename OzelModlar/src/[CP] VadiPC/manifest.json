@@ -1,0 +1,12 @@
+{
+  "Name": "[CP] ValleyPC Furniture",
+  "Author": "emrkvn",
+  "Version": "2.1.1",
+  "Description": "Adds custom pixel-art ValleyPC Desktop Computer and Laptop Computer furniture items and Maru's announcement letter.",
+  "UniqueID": "Local.VadiPC.CP",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:56324" ],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}

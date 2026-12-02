@@ -1,6 +1,6 @@
 # Stardew Valley Mod Türkçe Çevirileri & Özel Modlar
 
-Stardew Valley 1.6 mod paketi için tüm `tr.json` ve özel Türkçe çeviri dosyalarının tam yedeği (**137 dosya**, **92 mod/modül**), kendi geliştirdiğimiz **7 özel SMAPI modu** ve yamalanan mevcut mod düzeltmeleri.
+Stardew Valley 1.6 mod paketi için tüm `tr.json` ve özel Türkçe çeviri dosyalarının tam yedeği (**137 dosya**, **92 mod/modül**), kendi geliştirdiğimiz **8 özel SMAPI modu** ve yamalanan mevcut mod düzeltmeleri.
 
 ## Kurulum (Modlar Güncellendiğinde Geri Yükleme)
 1. **Türkçe Çeviriler + Yamalar:** PowerShell ile `.\kur.ps1` çalıştırın (veya `Mods` klasörünü oyunun `Stardew Valley\Mods` klasörüne kopyalayıp **"Hedefteki dosyaları değiştir"** deyin).
@@ -19,8 +19,9 @@ Tüm özel modların derlenmiş ve kuruluma hazır `.zip` paketleri `OzelModlar/
 | Mute On Focus Loss | `1.0.0` | `Antigravity.MuteOnFocusLoss` | `OzelModlar/MuteOnFocusLoss.zip` | Alt-Tab yapıldığında (pencere odak kaybettiğinde) tüm oyun seslerini ve müziği otomatik susturur, geri dönünce eski seviyesine getirir. |
 | Luck Tooltip Enhancer | `1.0.0` | `Local.LuckTooltipEnhancer` | `OzelModlar/LuckTooltipEnhancer.zip` | **UI Info Suite 2 Alternative** (`DazUki.UIInfoSuite2Alt` gerekli) şans ikonuna 0–100% şans yüzdesi, kesin değer ve min/max aralığı ekler. |
 | Wear More Rings UI Text Fit Fix | `1.0.0` | `Local.WearMoreRingsUIFix` | `OzelModlar/WearMoreRingsUIFix.zip` | Genişletilmiş yüzük slotlarıyla (`bcmpinc.WearMoreRings`, örn. 12 yüzük) envanter ekranındaki sağ bilgi satırlarının (çiftlik adı, para, gelir, Türkçe uzun tarih) yüzüklerin ve sağ üst ikonların üstüne binmesini / sağdan kesilmesini önler. |
+| ValleyPC (ValleyOS) | `2.1.1` | `Local.VadiPC` / `Local.VadiPC.CP` | `OzelModlar/VadiPC.zip` | Eve yerleştirilebilen Masaüstü & Dizüstü bilgisayarlarla çalışan tam kapsamlı **ValleyOS** sistemi: VadiMarket (kargo, indirim, Pierre tarzı tohum/ürün tooltip'i, `F1` Lookup Anything uyumu), VadiBank, VadiBorsa, Çiftlik & Stok Monitörü, Köylü Takipçisi, Balık Radarı, E-Posta, Notlar, Müzik Çalar ve Arcade (`[CP] VadiPC` dâhil, [Nexus:56324](https://www.nexusmods.com/stardewvalley/mods/56324)). |
 
-- Toplu kurulum paketi: `OzelModlar/OzelModlar-Tumu.zip` (7 özel modun tamamı).
+- Toplu kurulum paketi: `OzelModlar/OzelModlar-Tumu.zip` (8 özel modun tamamı — `VadiPC` + `[CP] VadiPC` dâhil).
 
 ## Değiştirilen / Yamalanan Mevcut Modlar (`DegistirilenModlar/`)
 

@@ -1,0 +1,10 @@
+{
+  "Name": "ValleyPC (ValleyOS)",
+  "Author": "emrkvn",
+  "Version": "2.1.1",
+  "Description": "Placeable Desktop & Laptop computers running ValleyOS: Online Market (discounts & cargo), Bank & Loans, Event-Driven Stock Exchange, Farm & Stock Monitor, Villager Tracker, Fish Radar, Mail, Notes, Jukebox & Arcade. English & Turkish.",
+  "UniqueID": "Local.VadiPC",
+  "EntryDll": "VadiPC.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:56324" ]
+}
